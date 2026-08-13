@@ -1,0 +1,38 @@
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribución
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Archivos temporales de Office
+~$*.xlsx
+~$*.xls
+
+# Datos de salida generados por el proceso
+SRC/Datos/Salida/*
+
+# Mantener la carpeta en Git aunque esté vacía
+!SRC/Datos/Salida/.gitkeep
+
+# Archivos temporales
+*.tmp
+*.temp
